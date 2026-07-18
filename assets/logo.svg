@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Crystal Laser Aesthetics">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#3a1458"/>
+      <stop offset="55%" stop-color="#1a0a2e"/>
+      <stop offset="100%" stop-color="#0a0514"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5e6b8"/>
+      <stop offset="35%" stop-color="#d4af37"/>
+      <stop offset="70%" stop-color="#b8860b"/>
+      <stop offset="100%" stop-color="#f0d78c"/>
+    </linearGradient>
+    <linearGradient id="crystal" x1="30%" y1="0%" x2="70%" y2="100%">
+      <stop offset="0%" stop-color="#e879f9"/>
+      <stop offset="25%" stop-color="#c026d3"/>
+      <stop offset="55%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#4c1d95"/>
+    </linearGradient>
+    <linearGradient id="facet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5d0fe" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#a21caf" stop-opacity="0.3"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <circle cx="200" cy="200" r="192" fill="url(#bg)"/>
+  <circle cx="200" cy="200" r="188" fill="none" stroke="url(#gold)" stroke-width="5"/>
+  <circle cx="200" cy="200" r="178" fill="none" stroke="#d4af37" stroke-width="1" opacity="0.45"/>
+  <!-- Crystal gem -->
+  <g filter="url(#glow)" transform="translate(200,118)">
+    <polygon points="0,-48 38,-8 22,42 -22,42 -38,-8" fill="url(#crystal)"/>
+    <polygon points="0,-48 38,-8 0,8" fill="url(#facet)" opacity="0.85"/>
+    <polygon points="0,-48 -38,-8 0,8" fill="#6b21a8" opacity="0.55"/>
+    <polygon points="0,8 38,-8 22,42" fill="#4c1d95" opacity="0.7"/>
+    <polygon points="0,8 -38,-8 -22,42" fill="#86198f" opacity="0.5"/>
+    <polygon points="-22,42 0,8 22,42" fill="#2e1065" opacity="0.8"/>
+    <line x1="0" y1="-48" x2="0" y2="42" stroke="#fce7f3" stroke-width="1.2" opacity="0.35"/>
+    <line x1="-38" y1="-8" x2="38" y2="-8" stroke="#fce7f3" stroke-width="0.8" opacity="0.25"/>
+  </g>
+  <text x="200" y="230" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" letter-spacing="6" fill="url(#gold)">CRYSTAL</text>
+  <text x="200" y="258" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="500" letter-spacing="5.5" fill="#d4af37">LASER AESTHETICS</text>
+</svg>
